@@ -138,9 +138,9 @@ const Contact = () => {
 
   return (
     <div className='flex flex-col lg:flex-row bg-[#F5F5DC]' id='contacts'>
-      {/* Left Side - Contact Info */}
+      {/* left side */}
       <div 
-      className='md:w-2/2 p-15 pt-20 bg-white w-full'>
+      className='lg:w-1/2 p-4 pt-6 sm:p-8 lg:p-20 bg-white w-full'>
         <motion.div 
         initial={{ opacity: 0, x: -100 }}
         whileInView={{ opacity: 1, x: 0 }}
@@ -149,7 +149,7 @@ const Contact = () => {
           delay:  0.2,
           ease: [0.4, 0, 0.2, 1],
         }}
-        className='w-5/6 m-auto'>
+        className='w-full lg:w-5/6 m-auto'>
         <h1 className='text-5xl text-amber-400 font-semibold mb-2'>Let&apos;s Connect</h1>
         <h2 className='text-xl text-[#2E2E2E] mb-10 opacity-90'>
           Open to Web3 projects, collaboration, and creative roles
@@ -162,12 +162,12 @@ const Contact = () => {
               className={`p-5 rounded-xl border ${item.borderColor} ${item.bgColor} hover:shadow-md transition-all hover:translate-y-[-4px]`}
             >
               <div className="flex items-center gap-4">
-                <div className={`p-3 rounded-lg ${item.bgColor} border ${item.borderColor}`}>
+                <div className={`p-3 rounded-lg ${item.bgColor} border ${item.borderColor} shrink-0`}>
                   {item.icon}
                 </div>
-                <div>
+                <div className="min-w-0 flex-1">
                   <p className='text-[#FFA500] font-bold'>{item.label}</p>
-                  <p className='text-gray-600 font-semibold text-sm hover:text-[#C21807] transition-colors'>
+                  <p className='text-gray-600 font-semibold text-sm hover:text-[#C21807] transition-colors break-all'>
                     {item.value}
                   </p>
                 </div>
@@ -178,8 +178,8 @@ const Contact = () => {
         </motion.div>
       </div>
 
-      {/* Right Side - Form */}
-      <div className='md:w-2/2 bg-[#F5F5DC] p-10 mt-20 flex justify-center items-center'>
+      {/* right side */}
+      <div className='lg:w-1/2 bg-[#F5F5DC] p-4 pt-10 sm:p-10 mt-10 lg:mt-20 flex justify-center items-center'>
         <form onSubmit={handleSubmit(onSubmit)}
         ref={formRef}
         className='w-full max-w-lg bg-white p-8 rounded-xl shadow-lg border border-[#F5F5DC]'>

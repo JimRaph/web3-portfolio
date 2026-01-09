@@ -120,7 +120,7 @@ const Projects = () => {
                 </div>
 
                 {/* Content */}
-                <div className={`md:w-3/4 p-8 rounded-xl border border-transparent 
+                <div className={`md:w-3/4 p-3 sm:p-8 rounded-xl border border-transparent 
                   group-hover:border-[#0033A0] transition-all ${index%2===0?
                   "bg-white dark:bg-[#1E1E1E]":"bg-[#FFFFFF] dark:bg-[#252525]"}`}>
                   <div className="flex justify-between items-start mb-4">

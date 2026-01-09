@@ -11,7 +11,7 @@ const Landing = () => {
     <section id="landing" className="bg-gradient-to-br from-[#FFD700] via-[#FFA500] to-[#FF4500]">
 
   <div className="w-5/6 m-auto flex flex-col md:flex-row 
-    items-center justify-center gap-8 md:gap-16 px-6 py-12 md:px-12 md:py-24">
+    items-center justify-center gap-8 md:gap-16 sm:px-6 py-12 md:px-12 md:py-24">
 
     {/* Text  */}
     <div className="md:w-1/2 space-y-3 md:space-y-4 mt-12 md:mt-32 text-center md:text-left">
@@ -28,13 +28,13 @@ const Landing = () => {
       <div className="flex md:flex-col border-[#FFD700] border-2 rounded-xl overflow-hidden">
         <button
         onClick={()=>scrollToSection("contacts")} className="flex-1 bg-[#FFD700] text-[#2E2E2E] 
-        font-semibold px-6 py-3 cursor-pointer hover:bg-[#f7cc8d] hover:text-white transition-all duration-500">
+        font-semibold sm:px-6 py-3 cursor-pointer hover:bg-[#f7cc8d] hover:text-white transition-all duration-500">
           Contact Me
         </button>
         <button 
         onClick={()=>scrollToSection("projects")}
         className="flex-1 text-[#2E2E2E]
-        font-semibold px-6 py-3 cursor-pointer hover:bg-[#ffd99377] hover:text-white transition-all duration-500">
+        font-semibold sm:px-6 py-3 cursor-pointer hover:bg-[#ffd99377] hover:text-white transition-all duration-500">
           View My Work
         </button>
       </div>
